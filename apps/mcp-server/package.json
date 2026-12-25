@@ -16,7 +16,7 @@
   "dependencies": {
     "@redline/db": "workspace:*",
     "@redline/shared": "workspace:*",
-    "@modelcontextprotocol/sdk": "1.32.2",
+    "@modelcontextprotocol/sdk": "1.32.3",
     "zod": "3.25.76"
   },
   "devDependencies": {
